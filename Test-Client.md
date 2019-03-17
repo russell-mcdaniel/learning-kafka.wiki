@@ -1,9 +1,27 @@
 ## Overview
 
+The test client provides commands to demonstrate Kafka features and exercise the broker for simple benchmarking purposes. The client supports basic broker administration, message producing, and message consuming tasks.
+
+## Features
+
+#### Administration
+
+* Describe broker configuration.
+* List topics. Includes configuration (partitions, replication) and statistics (messages).
+* Create topics.
+* Delete topics.
+
+#### Message Production
+
+* Generate messages.
+
+#### Message Consumption
+
+* Consume messages.
 
 ## Command Line
 
-> `test-client.exe [manage | produce | consume] `
+> `test-client.exe [manage | produce | consume] --topic {topic name} --`
 
 ---
 
