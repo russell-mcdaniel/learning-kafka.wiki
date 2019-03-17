@@ -1,1 +1,1 @@
-This repository is a personal learning project for Kafka.
+This repository is a learning project for Kafka.
