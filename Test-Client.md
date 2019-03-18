@@ -37,7 +37,7 @@ Verbs
 
 Manage Options
 
-> `test-client.exe manage --bootstrap {server:port} --scope {broker | topic} --action {list | describe | create | configure | delete } --name {broker / topic name}`
+> `test-client.exe manage --bootstrap {server:port} --scope {broker | topic} --action {list | describe | create | configure | delete } --name {broker / topic name} --partitions {partitions} --replicationfactor {replication factor}`
 
 * **bootstrap**.
 * **scope**.
