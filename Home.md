@@ -9,6 +9,7 @@ This repository is a learning project for Kafka.
 | List brokers       | `manage --bootstrap kafka:9092 --scope broker --action list` |
 | List topics        | `manage --bootstrap kafka:9092 --scope topic --action list` |
 | Create topic       | `manage --bootstrap kafka:9092 --scope topic --action create --name test-topic` |
+| Produce messages   | `produce --bootstrap kafka:9092 --topic test-topic --rate 60 --size 1024 --threads 1` |
 
 ## Third-Party Libraries
 
