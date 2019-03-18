@@ -6,10 +6,20 @@ The test client provides commands to demonstrate Kafka features and exercise the
 
 #### Administration
 
-* Describe broker configuration.
-* List topics. Includes configuration (partitions, replication) and statistics (messages).
-* Create topics.
-* Delete topics.
+Provides topic management functions.
+
+**Scope**
+
+* Broker.
+* Topic.
+
+**Actions**
+
+* List. Basic configuration information and statistics.
+* Describe. Detailed configuration and state information for a specific broker or topic.
+* Create.
+* Configure.
+* Delete.
 
 #### Message Production
 
@@ -21,7 +31,29 @@ The test client provides commands to demonstrate Kafka features and exercise the
 
 ## Command Line
 
-> `test-client.exe [manage | produce | consume] --topic {topic name} --`
+Verbs
+
+> `test-client.exe [manage | produce | consume] [options]`
+
+Manage Options
+
+> `test-client.exe manage --bootstrap {server:port} --scope {broker | topic} --action {list | describe | create | configure | delete } --name {broker / topic name}`
+
+* **bootstrap**.
+* **scope**.
+* **action**.
+* **name**.
+
+Produce Options
+
+* **topic**.
+* **partitions**. Creates a thread per partition.
+* **rate**. The rate in messages/minute to produce messages to a topic. For topics with multiple partitions, the messages will be distributed evenly across its partitions.
+
+Consume Options
+
+* **topic**.
+* **rate**. The maximum rate to consume messages from a topic.
 
 ---
 
