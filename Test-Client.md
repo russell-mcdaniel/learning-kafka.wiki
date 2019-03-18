@@ -33,13 +33,17 @@ Provides topic management functions.
 
 Verbs
 
-> `test-client.exe [manage | produce | consume] [options]`
+> `test-client.exe [manage | produce | consume] --bootstrap {server:port} [verb-specific options]`
+
+* **manage**.
+* **produce**.
+* **consume**.
+* **bootstrap**.
 
 Manage Options
 
 > `test-client.exe manage --bootstrap {server:port} --scope {broker | topic} --action {list | describe | create | configure | delete } --name {broker / topic name} --partitions {partitions} --replicationfactor {replication factor}`
 
-* **bootstrap**.
 * **scope**.
 * **action**.
 * **name**.
