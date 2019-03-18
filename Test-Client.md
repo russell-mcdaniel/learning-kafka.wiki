@@ -52,6 +52,8 @@ Manage Options
 
 Produce Options
 
+> `test-client.exe produce --bootstrap {server:port} --topic {topic name} --rate {rate} --size {size} --threads {threads}`
+
 * **topic**. The name of the topic to produce to.
 * **rate**. The rate in messages per minute for producing messages to a topic. For topics with multiple partitions, the messages will be distributed evenly across its partitions.
 * **size**. The size of the messages to produce (in bytes).
