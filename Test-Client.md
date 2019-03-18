@@ -43,16 +43,18 @@ Manage Options
 * **scope**.
 * **action**.
 * **name**.
+* **partitions**. The number of partitions to create for a new topic.
+* **replicationfactor**. The replication factor to apply to each partition during topic creation.
 
 Produce Options
 
-* **topic**.
-* **partitions**. Creates a thread per partition.
-* **rate**. The rate in messages/minute to produce messages to a topic. For topics with multiple partitions, the messages will be distributed evenly across its partitions.
+* **topic**. The name of the topic to produce to.
+* **rate**. The rate in messages per minute for producing messages to a topic. For topics with multiple partitions, the messages will be distributed evenly across its partitions.
+* **threads**. The number of threads created to produce messages. If the number of threads is less than the number of partitions, the partitions will be distributed across the available threads. If the number of threads is greater than the number of partitions, the threads will be distributed across the partitions. If the number of threads and partitions do not divide evenly, there will be unbalanced workloads on threads or message volumes on partitions.
 
 Consume Options
 
-* **topic**.
+* **topic**. The name of the topic to consume from.
 * **rate**. The maximum rate to consume messages from a topic.
 
 ---
