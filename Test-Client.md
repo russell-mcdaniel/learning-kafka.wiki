@@ -54,6 +54,7 @@ Produce Options
 
 * **topic**. The name of the topic to produce to.
 * **rate**. The rate in messages per minute for producing messages to a topic. For topics with multiple partitions, the messages will be distributed evenly across its partitions.
+* **size**. The size of the messages to produce (in bytes).
 * **threads**. The number of threads created to produce messages. If the number of threads is less than the number of partitions, the partitions will be distributed across the available threads. If the number of threads is greater than the number of partitions, the threads will be distributed across the partitions. If the number of threads and partitions do not divide evenly, there will be unbalanced workloads on threads or message volumes on partitions.
 
 Consume Options
