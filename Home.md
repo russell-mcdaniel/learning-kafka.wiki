@@ -1,5 +1,13 @@
 This repository is a learning project for Kafka.
 
+## Debugging Information
+
+**Argument Strings**
+
+| Task               | Arguments |
+|--------------------|-----------|
+| Create topic       | `manage --bootstrap kafka:9092 --scope topic --action create --name test-topic` |
+
 ## Third-Party Libraries
 
 **[Command Line Parser](https://github.com/commandlineparser/commandline).**
