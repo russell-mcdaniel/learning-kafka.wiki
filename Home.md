@@ -16,3 +16,7 @@ This repository is a learning project for Kafka.
 **[Command Line Parser](https://github.com/commandlineparser/commandline).**
 
 **[Confluent Apache Kafka .NET](https://github.com/confluentinc/confluent-kafka-dotnet).**
+
+## Resources
+
+* [Building Apache Kafka cluster using docker-compose and VirtualBox](https://better-coding.com/building-apache-kafka-cluster-using-docker-compose-and-virtualbox/)
